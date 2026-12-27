@@ -1,0 +1,8 @@
+# Route templates for the DummyJSON shop API, checked top to bottom (first match wins),
+# the same way a web framework matches routes. Fixed paths go first.
+# Numeric ids are grouped automatically; templates are needed for TEXT ids
+# (like a category slug, or a bad id such as /products/abc).
+/products/search
+/products/categories
+/products/category/{slug}
+/products/{id}
